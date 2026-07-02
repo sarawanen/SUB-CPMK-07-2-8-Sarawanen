@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tabel Data Layanan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>📋 Sistem Input Data Layanan</h1>
+    <p>Daftar seluruh data yang telah diinput</p>
+  </header>
+
+  <nav>
+    <a href="index.html">Form Input</a>
+    <a href="tabel.html" class="active">Tabel Data</a>
+  </nav>
+
+  <main>
+    <section class="card">
+      <div class="table-head">
+        <h2>Tabel Data Layanan <span id="jumlahData" class="badge-count"></span></h2>
+        <div class="table-actions">
+          <input type="text" id="cariData" placeholder="🔍 Cari nama / NIM..." />
+          <button type="button" id="btnHapusSemua" class="btn btn-outline">🗑️ Hapus Semua</button>
+        </div>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>No</th>
+              <th>Nama</th>
+              <th>NIM</th>
+              <th>Jenis Layanan</th>
+              <th>Keterangan</th>
+              <th>Waktu Input</th>
+              <th>Aksi</th>
+            </tr>
+          </thead>
+          <tbody id="tbodyData">
+            <!-- diisi otomatis via JavaScript -->
+          </tbody>
+        </table>
+      </div>
+
+      <p id="emptyState" class="empty-state" hidden>
+        Belum ada data. Yuk tambahkan data lewat halaman
+        <a href="index.html">Form Input</a>.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2026 Sistem Input Data Layanan — Tugas SUB-CPMK-07-2-8</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
